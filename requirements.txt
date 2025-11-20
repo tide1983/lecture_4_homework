@@ -1,0 +1,4 @@
+echo "pytest==7.4.0
+requests==2.31.0
+selenium==4.11.2
+webdriver-manager==3.8.6" > requirements.txt
